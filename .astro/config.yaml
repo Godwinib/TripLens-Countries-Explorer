@@ -1,0 +1,6 @@
+project:
+    name: triplens-countries-explorer-analytic
+
+postgres:
+    enabled: false
+    
